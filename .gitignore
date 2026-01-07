@@ -1,0 +1,64 @@
+####################################
+# GLOBAL
+####################################
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+####################################
+# PYTHON (BACKEND)
+####################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+.env/
+.env.local/
+
+# FastAPI / Python cache
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+
+####################################
+# DATABASE / LOCAL FILES
+####################################
+*.sqlite3
+*.db
+
+####################################
+# NODE / FRONTEND
+####################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+####################################
+# VITE / REACT BUILD
+####################################
+dist/
+build/
+.vite/
+
+####################################
+# IDE / EDITOR
+####################################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+####################################
+# OS FILES
+####################################
+.DS_Store
+Thumbs.db
